@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Matt Waterman | Recording &amp; Mixing Engineer — Grand Rapids, MI</title>
+<meta name="description" content="Grand Rapids recording and mixing engineer helping genre-blending artists and songwriters make records they're proud of. Remote sessions welcome.">
+<link rel="canonical" href="https://mattwatermanmusic.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matt Waterman | Recording &amp; Mixing Engineer — Grand Rapids, MI">
+<meta property="og:description" content="Producer, recording &amp; mixing engineer, session guitarist. Grand Rapids, MI. Remote sessions welcome.">
+<meta property="og:url" content="https://mattwatermanmusic.com/">
+<meta property="og:image" content="https://mattwatermanmusic.com/img/matt-waterman.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Google Search Console: paste the HTML-tag verification meta here -->
+<!-- <meta name="google-site-verification" content="PASTE_TOKEN_HERE"> -->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231E2A44'/><text y='68' x='50' text-anchor='middle' font-family='Helvetica' font-weight='300' font-size='44' fill='%23F3F5F8'>MW</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Matt Waterman — Recording & Mixing Engineer",
+  "description": "Freelance recording and mixing engineer, producer, and session guitarist based in Grand Rapids, Michigan. Specializing in singer-songwriters and independent artists.",
+  "url": "https://mattwatermanmusic.com/",
+  "image": "https://mattwatermanmusic.com/img/matt-waterman.jpg",
+  "email": "matthew.a.waterman@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Grand Rapids", "addressRegion": "MI", "addressCountry": "US" },
+  "areaServed": "Grand Rapids, MI and worldwide (remote)",
+  "priceRange": "$40/hr",
+  "knowsAbout": ["Recording", "Mixing", "Music Production", "Session Musician", "Demo Recording"],
+  "sameAs": [
+    "https://www.instagram.com/sweet.waddy/",
+    "https://linktr.ee/mattwaterman",
+    "https://www.youtube.com/watch?v=_OmR1q6ItmE"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Matt Waterman",
+    "jobTitle": "Recording & Mixing Engineer",
+    "worksFor": { "@type": "Organization", "name": "School of Rock Grand Rapids" }
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   MATT WATERMAN
+   Palette: deep navy · off-white · hairline rules
+   Type:    Jost (200 / 300 / 400)
+   ============================================================ */
+
+:root{
+  --ink:     #1E2A44;
+  --navy:    #253352;
+  --navy-2:  #2B3A5C;
+  --paper:   #F3F5F8;
+  --muted:   rgba(243,245,248,.68);
+  --faint:   rgba(243,245,248,.44);
+  --line:    rgba(243,245,248,.15);
+  --line-2:  rgba(243,245,248,.28);
+  --sky:     #9DB4D6;
+  --art:     96px;          /* album art size — change this one number */
+  --art-sm:  72px;          /* ...and this one for narrow screens */
+
+  --wrap: 1120px;
+  --narrow: 720px;
+  --pad: clamp(22px, 5vw, 60px);
+  --step: clamp(76px, 10vw, 148px);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:90px; }
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--paper);
+  font-family:'Jost',system-ui,-apple-system,sans-serif;
+  font-weight:300;
+  font-size:18px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{ color:inherit; }
+img{ display:block; max-width:100%; }
+
+.wrap{ max-width:var(--wrap); margin:0 auto; padding-left:var(--pad); padding-right:var(--pad); }
+.narrow{ max-width:var(--narrow); margin-left:auto; margin-right:auto; }
+
+h1,h2,h3{ font-weight:200; letter-spacing:.005em; margin:0; }
+.eyebrow{
+  font-size:11.5px; font-weight:400; letter-spacing:.26em; text-transform:uppercase;
+  color:var(--faint); margin:0 0 20px;
+}
+
+.section{ padding-top:var(--step); padding-bottom:var(--step); }
+.tint{ background:var(--navy); }
+.center{ text-align:center; }
+
+.sec-title{ font-size:clamp(26px,3.8vw,40px); font-weight:200; line-height:1.15; text-align:center; margin:0 0 12px; }
+.sec-sub{
+  text-align:center; color:var(--faint); font-size:12px; font-weight:400;
+  letter-spacing:.24em; text-transform:uppercase; margin:0 0 clamp(40px,5vw,64px);
+}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky; top:0; z-index:60;
+  background:rgba(30,42,68,.94);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; height:74px; gap:16px; }
+.nav-links{ display:flex; gap:26px; }
+.nav-links a{
+  font-size:11px; font-weight:400; letter-spacing:.2em; text-transform:uppercase;
+  text-decoration:none; color:var(--muted); padding-bottom:3px; border-bottom:1px solid transparent;
+  transition:color .2s, border-color .2s;
+}
+.nav-links a:hover{ color:var(--paper); border-bottom-color:var(--line-2); }
+.mark{
+  font-size:clamp(15px,2vw,20px); font-weight:200; letter-spacing:.34em;
+  text-transform:uppercase; text-decoration:none; white-space:nowrap; text-align:center;
+}
+.nav-right{ display:flex; justify-content:flex-end; }
+@media(max-width:820px){
+  .nav-in{ grid-template-columns:1fr; height:auto; padding-top:16px; padding-bottom:16px; gap:12px; }
+  .nav-links{ order:2; justify-content:center; flex-wrap:wrap; gap:18px; }
+  .nav-right{ display:none; }
+  .mark{ order:1; letter-spacing:.28em; }
+}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-block; text-decoration:none; text-align:center;
+  font-size:11px; font-weight:400; letter-spacing:.22em; text-transform:uppercase;
+  padding:17px 34px; border:1px solid var(--line-2); color:var(--paper);
+  transition:background .25s, color .25s, border-color .25s;
+}
+.btn:hover{ background:var(--paper); color:var(--ink); border-color:var(--paper); }
+.btn--solid{ background:var(--paper); color:var(--ink); border-color:var(--paper); }
+.btn--solid:hover{ background:transparent; color:var(--paper); border-color:var(--line-2); }
+.btn-row{ display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin-top:38px; }
+
+/* ---------- masthead ---------- */
+.masthead{ padding-top:clamp(40px,5vw,64px); padding-bottom:clamp(30px,3.5vw,48px); text-align:center; }
+.masthead p.lead{ color:var(--muted); max-width:56ch; margin:0 auto; }
+.masthead .rule{ width:52px; height:1px; background:var(--line-2); margin:26px auto 0; }
+
+/* ---------- portrait (top of page, full colour, head-and-shoulders crop) ---------- */
+.portrait{
+  margin:0 auto clamp(30px,4vw,44px);
+  width:clamp(201px,27.6vw,273px);
+}
+.portrait img{
+  width:100%; aspect-ratio:1/1; object-fit:cover;
+  object-position:center 16%;      /* nudge this % to raise/lower the crop */
+  border:1px solid var(--line-2);
+}
+.portrait figcaption{
+  font-size:10.5px; font-weight:400; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--faint); margin-top:14px; text-align:center;
+}
+
+/* ---------- intro ---------- */
+.intro p{
+  font-size:clamp(19px,2.4vw,25px); font-weight:200; line-height:1.6;
+  color:rgba(243,245,248,.9); max-width:30ch; margin:0 auto 22px; text-align:center;
+}
+.intro p:last-child{ margin-bottom:0; }
+
+/* ---------- welcome ---------- */
+.welcome-body{ max-width:70ch; margin:0 auto; }
+.welcome-body p{ margin:0 0 22px; color:rgba(243,245,248,.86); }
+.welcome-body p:last-child{ margin-bottom:0; }
+
+/* ---------- process ---------- */
+.process{ max-width:940px; margin:0 auto; }
+.step{ padding:clamp(30px,4vw,44px) 0; border-top:1px solid var(--line); }
+.step:last-child{ border-bottom:1px solid var(--line); }
+.step-in{ display:grid; grid-template-columns:minmax(0,230px) minmax(0,1fr); gap:clamp(24px,4vw,56px); align-items:start; }
+@media(max-width:800px){ .step-in{ grid-template-columns:1fr; gap:14px; } }
+.step h3{ font-size:12px; font-weight:400; letter-spacing:.24em; text-transform:uppercase; color:var(--sky); padding-top:6px; }
+.step p{ margin:0; color:rgba(243,245,248,.86); }
+
+/* ---------- two lanes: bands vs solo ---------- */
+.lanes{ display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); margin-top:clamp(40px,5vw,64px); }
+@media(max-width:760px){ .lanes{ grid-template-columns:1fr; } }
+.lanes > div{ background:var(--ink); padding:clamp(28px,3.6vw,44px); }
+.tint .lanes > div{ background:var(--navy); }
+.lanes .lane-label{
+  font-size:13.5px; font-weight:400; letter-spacing:.26em; text-transform:uppercase;
+  color:var(--sky); display:block; margin-bottom:14px;
+}
+.lanes h3{ font-size:23px; font-weight:200; margin:0 0 14px; line-height:1.25; }
+.lanes p{ margin:0 0 16px; color:rgba(243,245,248,.86); font-size:16.5px; }
+.lanes p:last-child{ margin-bottom:0; }
+.lanes .tag{
+  display:inline-block; margin-top:6px; margin-right:7px;
+  font-size:10.5px; font-weight:400; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--faint); border:1px solid var(--line); padding:6px 11px;
+}
+
+/* ---------- credit ledger ---------- */
+.ledger{ border-top:0; }
+.row:first-child{ border-top:1px solid var(--line); }
+.row{
+  display:grid; grid-template-columns:var(--art) minmax(0,1fr) minmax(0,1.25fr) 208px;
+  gap:clamp(16px,2.4vw,30px); align-items:center;
+  padding:22px 16px; margin:0 -16px;
+  border-bottom:1px solid var(--line);
+  transition:background .25s ease;
+}
+.row:hover{ background:rgba(243,245,248,.045); }
+.art{
+  width:var(--art); height:var(--art); background:var(--navy-2); color:var(--faint);
+  display:grid; place-items:center; overflow:hidden; position:relative;
+  font-size:calc(var(--art) * .28); font-weight:200; letter-spacing:.06em;
+}
+.art img{ width:100%; height:100%; object-fit:cover; object-position:center; position:absolute; inset:0; }
+.tt .artist{ font-size:clamp(17px,2vw,21px); font-weight:300; line-height:1.24; }
+.tt .title{ font-size:14.5px; color:var(--muted); margin-top:2px; }
+.yr{ color:var(--faint); }
+.roles{ font-size:11px; font-weight:400; letter-spacing:.15em; text-transform:uppercase; line-height:1.9; color:var(--faint); }
+.links{ display:flex; gap:8px; justify-self:end; flex-wrap:wrap; align-items:center; }
+.lk{
+  display:grid; place-items:center; width:38px; height:38px;
+  text-decoration:none; border:1px solid var(--line);
+  background:rgba(243,245,248,.04);
+  transition:background .2s, border-color .2s, transform .2s;
+}
+.lk svg{ width:18px; height:18px; display:block; }
+.lk:hover{ background:rgba(243,245,248,.13); border-color:var(--line-2); transform:translateY(-1px); }
+
+/* video button — YouTube thumbnail with a play badge */
+.lk-vid{
+  position:relative; width:68px; height:38px; overflow:hidden; padding:0;
+  border:1px solid var(--line-2); display:block;
+}
+.lk-vid img{ width:100%; height:100%; object-fit:cover; opacity:.62; transition:opacity .25s, transform .35s; }
+.lk-vid .pl{
+  position:absolute; inset:0; display:grid; place-items:center; color:var(--paper);
+  text-shadow:0 1px 6px rgba(0,0,0,.6);
+}
+.lk-vid .pl svg{ width:16px; height:16px; }
+.lk-vid:hover img{ opacity:.9; transform:scale(1.06); }
+.lk-vid:hover{ border-color:var(--paper); }
+@media(max-width:900px){
+  .row{ grid-template-columns:var(--art-sm) 1fr; gap:14px 16px; align-items:start; }
+  .art{ width:var(--art-sm); height:var(--art-sm); grid-row:span 3; }
+  .roles,.links{ grid-column:2; }
+  .links{ justify-self:start; }
+}
+
+/* ---------- 30-second previews ---------- */
+.pv{
+  display:inline-flex; align-items:center; gap:11px;
+  margin-top:12px; padding:7px 15px 7px 8px;
+  background:transparent; border:1px solid var(--line); color:var(--muted);
+  font-family:inherit; font-size:12px; font-weight:400; letter-spacing:.1em;
+  text-transform:uppercase; cursor:pointer; position:relative; overflow:hidden;
+  max-width:100%; transition:border-color .2s, color .2s, background .2s;
+}
+.pv:hover{ border-color:var(--line-2); color:var(--paper); background:rgba(243,245,248,.05); }
+.pv .pv-ico{
+  flex:none; width:24px; height:24px; display:grid; place-items:center;
+  border-radius:50%; background:var(--sky);
+}
+.pv .pv-ico svg{ width:11px; height:11px; }
+.pv .pv-ico svg path{ fill:var(--ink); }
+.pv .pv-name{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.pv .pv-bar{
+  position:absolute; left:0; bottom:0; height:2px; width:100%;
+  background:transparent; pointer-events:none;
+}
+.pv .pv-bar i{ display:block; height:100%; width:0; background:var(--sky); transition:width .12s linear; }
+.pv.playing{ border-color:var(--sky); color:var(--paper); }
+.pv[hidden]{ display:none; }
+
+/* ---------- services ---------- */
+.svc{ display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
+@media(max-width:760px){ .svc{ grid-template-columns:1fr; } }
+.svc > div{ background:var(--ink); padding:clamp(26px,3.4vw,40px); }
+.tint .svc > div{ background:var(--navy); }
+.svc .num{ font-size:16.5px; font-weight:400; letter-spacing:.24em; text-transform:uppercase; color:var(--sky); display:block; margin-bottom:16px; line-height:1.35; }
+.svc h3{ font-size:clamp(25px,3vw,33px); font-weight:200; margin:0 0 16px; line-height:1.2; }
+.svc p{ margin:0; color:var(--muted); font-size:16.5px; }
+.svc ul{ margin:0; padding:0; list-style:none; }
+.svc li{
+  font-size:12px; font-weight:400; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--faint); padding-left:18px; position:relative; line-height:2.1;
+}
+.svc li::before{ content:""; position:absolute; left:0; top:1.05em; width:9px; height:1px; background:var(--line-2); }
+
+/* ---------- rates ---------- */
+.rates{ display:grid; grid-template-columns:1.2fr 1fr; gap:clamp(30px,5vw,68px); align-items:start; }
+@media(max-width:880px){ .rates{ grid-template-columns:1fr; } }
+.price-list{ border-top:1px solid var(--line-2); }
+.price{ display:flex; align-items:baseline; gap:20px; padding:22px 0; border-bottom:1px solid var(--line); }
+.price .what{ font-size:17px; }
+.price .note{ font-size:11px; font-weight:400; letter-spacing:.15em; text-transform:uppercase; color:var(--faint); margin-top:3px; }
+.price .amt{ margin-left:auto; font-size:clamp(22px,3vw,30px); font-weight:200; white-space:nowrap; }
+
+.offer{ border:1px solid var(--line-2); padding:clamp(28px,3.6vw,40px); }
+.offer h3{ font-size:25px; font-weight:200; margin:10px 0 14px; }
+.offer p{ color:var(--muted); font-size:16.5px; }
+.offer ol{ margin:24px 0; padding:0; list-style:none; counter-reset:s; }
+.offer li{
+  counter-increment:s; position:relative; padding-left:42px;
+  padding-bottom:14px; margin-bottom:14px; border-bottom:1px solid var(--line);
+  font-size:16px; line-height:1.5; color:rgba(243,245,248,.86);
+}
+.offer li:last-child{ border-bottom:0; padding-bottom:0; margin-bottom:0; }
+.offer li::before{ content:counter(s,decimal-leading-zero); position:absolute; left:0; top:1px; font-size:13px; font-weight:400; letter-spacing:.1em; color:var(--sky); }
+.offer .cap{ font-size:10.5px; font-weight:400; letter-spacing:.16em; text-transform:uppercase; color:var(--faint); margin-top:20px; }
+
+/* ---------- the room (full-bleed panoramas) ---------- */
+.room{ padding-top:var(--step); padding-bottom:var(--step); }
+.bleed{ width:100vw; margin-left:calc(50% - 50vw); }
+.pano{ position:relative; margin:0; }
+.pano + .pano{ margin-top:6px; }
+.pano img{
+  width:100%; height:clamp(190px,29vh,400px); object-fit:cover; display:block;
+  background:var(--navy-2);
+  filter:saturate(.92) brightness(.94);
+  transition:filter .5s ease;
+}
+.pano:hover img{ filter:saturate(1) brightness(1); }
+.pano figcaption{
+  position:absolute; left:0; bottom:0; padding:10px 18px;
+  background:rgba(30,42,68,.82); backdrop-filter:blur(4px);
+  font-size:10.5px; font-weight:400; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--paper);
+}
+.room-foot{ text-align:center; margin-top:clamp(28px,4vw,44px); }
+
+/* ---------- elsewhere ---------- */
+.split{ display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
+@media(max-width:860px){ .split{ grid-template-columns:1fr; } }
+.split > div{ background:var(--ink); padding:clamp(26px,3vw,36px); display:flex; flex-direction:column; }
+.tint .split > div{ background:var(--navy); }
+.split .kicker{ font-size:11px; font-weight:400; letter-spacing:.24em; text-transform:uppercase; color:var(--sky); }
+.split h3{ font-size:20px; font-weight:200; margin:12px 0 12px; }
+.split p{ margin:0 0 24px; color:var(--muted); font-size:16px; }
+.split a.tl{
+  margin-top:auto; align-self:flex-start; text-decoration:none;
+  font-size:11px; font-weight:400; letter-spacing:.18em; text-transform:uppercase;
+  border-bottom:1px solid var(--line-2); padding-bottom:4px; transition:border-color .2s;
+}
+.split a.tl:hover{ border-bottom-color:var(--paper); }
+
+/* ---------- footer ---------- */
+.foot{ border-top:1px solid var(--line); padding:34px 0; }
+.foot-in{ display:flex; flex-wrap:wrap; gap:12px 28px; align-items:center; justify-content:center; text-align:center; }
+.foot span, .foot a{ font-size:11px; font-weight:400; letter-spacing:.16em; text-transform:uppercase; color:var(--faint); text-decoration:none; }
+.foot a:hover{ color:var(--paper); }
+
+/* ---------- a11y ---------- */
+a:focus-visible, .btn:focus-visible{ outline:2px solid var(--sky); outline-offset:4px; }
+.skip{ position:absolute; left:-9999px; }
+.skip:focus{ left:12px; top:12px; z-index:200; background:var(--paper); color:var(--ink); padding:10px 16px; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } *{ transition-duration:.01ms !important; } }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#welcome">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-spotify" viewBox="0 0 24 24"><path fill="#1ED760" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path fill="#FA243C" d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></symbol>
+    <symbol id="i-tidal" viewBox="0 0 24 24"><path fill="#FFFFFF" d="M12.012 3.992L8.008 7.996 4.004 3.992 0 7.996 4.004 12l4.004-4.004L12.012 12l-4.004 4.004 4.004 4.004 4.004-4.004L12.012 12l4.004-4.004-4.004-4.004zM16.042 7.996l3.979-3.979L24 7.996l-3.979 3.979z"/></symbol>
+    <symbol id="i-bandcamp" viewBox="0 0 24 24"><path fill="#408294" d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="#FFFFFF" d="M8 5.5v13l10-6.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="#FFFFFF" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></symbol>
+  </defs>
+</svg>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <div class="nav-links">
+      <a href="#credits">Credits</a>
+      <a href="#process">Process</a>
+      <a href="#welcome">About</a>
+    </div>
+    <a class="mark" href="#top">Matt Waterman</a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#rates">Rates</a>
+        <a href="#contact">Start a Project</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header id="top" class="masthead wrap">
+  <figure class="portrait">
+    <img src="img/matt-waterman.jpg" alt="Matt Waterman, recording and mixing engineer, Grand Rapids MI">
+  </figure>
+  <p class="eyebrow">Recording · Mixing · Production · Grand Rapids, MI</p>
+  <p class="lead"></p>
+  <div class="rule"></div>
+</header>
+
+<!-- =================== INTRO =================== -->
+<section id="intro" class="section tint">
+  <div class="wrap">
+    <div class="intro">
+      <p>[Your intro paragraph goes here. Two or three sentences — who you are, what you make, and why someone should keep reading. This is the first thing a visitor actually reads, so it should sound like you talking, not like a website.]</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== CREDITS =================== -->
+<section id="credits" class="section">
+  <div class="wrap">
+    <h2 class="sec-title">Selected Credits</h2>
+    <p class="sec-sub"></p>
+
+    <div class="ledger">
+
+      <article class="row">
+        <div class="art" data-initial="A"><img alt="" loading="lazy" src="img/annalies-tang.jpg"></div>
+        <div class="tt">
+          <div class="artist">Annalies Tang</div>
+          <div class="title">Annalies Tang <span class="yr">· 2026</span></div>
+          <button class="pv" type="button" data-src="audio/annalies-tang.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Farewell Words</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Producer / Recording Engineer / Mixing Engineer / Guitars / Bass</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/6WTSOtSKN9DHQWIW6vZNs5" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/annalies-tang/6793764768" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/artist/45239853" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="N"><img alt="" loading="lazy" src="img/nunya.jpg"></div>
+        <div class="tt">
+          <div class="artist">Nunya</div>
+          <div class="title">Nunya <span class="yr">· 2025</span></div>
+          <button class="pv" type="button" data-src="audio/nunya.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">better year</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Recording Engineer / Lead Guitar</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/2WKg4OJwJYSUdo5330VQ8c" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/nunya-ep/1851812463" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/472001262/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="K"><img alt="" loading="lazy" src="img/wrong-idea.jpg"></div>
+        <div class="tt">
+          <div class="artist">Knorberg</div>
+          <div class="title">Wrong Idea <span class="yr">· 2025</span></div>
+          <button class="pv" type="button" data-src="audio/wrong-idea.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">The Original</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Recording / Mixing</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/6a5GsmJaSRQdjyFCccTZ2y" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/wrong-idea-ep/1826335664" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/447642786/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="N"><img alt="" loading="lazy" src="img/dont-worry.jpg"></div>
+        <div class="tt">
+          <div class="artist">Nonbinary</div>
+          <div class="title">Don't Worry, I Understand <span class="yr">· 2025</span></div>
+          <button class="pv" type="button" data-src="audio/dont-worry.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Don't Worry, I Understand</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Producer / Recording Engineer / Guitars / Backing Vocals / Synthesizers</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/track/61rJe1gQA6i8isWGpVFiQF" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/dont-worry-i-understand-single/1817340732" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/438730314/track/438730315" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="I"><img alt="" loading="lazy" src="img/who-loves-you.jpg"></div>
+        <div class="tt">
+          <div class="artist">Influenced By Kings</div>
+          <div class="title">Who Loves You <span class="yr">· 2025</span></div>
+          <button class="pv" type="button" data-src="audio/who-loves-you.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">The Sun Will Always Shine</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Producer / Recording / Mixing / Mastering / Guitars / Bass / Keys / BGV</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/7eTMl6SNDBm74r8QDmMH5i" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/who-loves-you/1806776283" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/428294597/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="N"><img alt="" loading="lazy" src="img/pill-head.jpg"></div>
+        <div class="tt">
+          <div class="artist">Nonbinary</div>
+          <div class="title">Pill Head <span class="yr">· 2024</span></div>
+          <button class="pv" type="button" data-src="audio/pill-head.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Pill Head</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Producer / Recording / Mixing / Guitars / Bass / Backing Vocals / Synths</div>
+        <div class="links">
+          <a class="lk lk-vid" href="https://www.youtube.com/watch?v=B3Qzxpx98tI" target="_blank" rel="noopener" aria-label="Watch the music video" title="Watch the music video"><img src="https://img.youtube.com/vi/B3Qzxpx98tI/mqdefault.jpg" alt="" loading="lazy"><span class="pl"><svg><use href="#i-play"></use></svg></span></a>
+          <a class="lk" href="https://open.spotify.com/track/11qX0lJsYx5CQazmwTTbeq" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/pill-head-single/1725624150" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/track/339556232/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="P"><img alt="" loading="lazy" src="img/treats.jpg"></div>
+        <div class="tt">
+          <div class="artist">Poindexter</div>
+          <div class="title">Treats <span class="yr">· 2023</span></div>
+          <button class="pv" type="button" data-src="audio/treats.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Body Like That</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Recording Engineer (tracks 2, 3, 8)</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/582w4ysx1o6rfe291qUciG" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/treats/1698515709" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/305888795/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="D"><img alt="" loading="lazy" src="img/people-let-you-down.jpg"></div>
+        <div class="tt">
+          <div class="artist">The Devil's Cut</div>
+          <div class="title">People Let You Down <span class="yr">· 2018</span></div>
+          <button class="pv" type="button" data-src="audio/people-let-you-down.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Old Ghosts and Classic Cars</span><span class="pv-bar"><i></i></span></button>
+          <a class="lk" href="https://thedevilscutmi.bandcamp.com/album/people-let-you-down" target="_blank" rel="noopener" aria-label="Listen on Bandcamp" title="Listen on Bandcamp"><svg><use href="#i-bandcamp"></use></svg></a>
+        </div>
+        <div class="roles">Producer / Recording / Mixing / Backing Vocals / Keys &amp; Guitar Overdubs</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/2NnYtPph0TZQcdCdsnU5G6" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/people-let-you-down/1350992497" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/84978849/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+          <a class="lk" href="https://thedevilscutmi.bandcamp.com/album/people-let-you-down" target="_blank" rel="noopener" aria-label="Listen on Bandcamp" title="Listen on Bandcamp"><svg><use href="#i-bandcamp"></use></svg></a>
+        </div>
+      </article>
+      <article class="row">
+        <div class="art" data-initial="W"><img alt="" loading="lazy" src="img/vol-1.jpg"></div>
+        <div class="tt">
+          <div class="artist">Wormfoot</div>
+          <div class="title">Vol. 1 <span class="yr">· 2018</span></div>
+          <button class="pv" type="button" data-src="audio/vol-1.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Diamonds in the Sky</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Recording / Mixing / Mastering</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/0udkxajPTqLsOxFYPZCcfD" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/vol-1/1445733707" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/100347844" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+          <a class="lk" href="https://wormfoot.bandcamp.com/album/vol-1" target="_blank" rel="noopener" aria-label="Listen on Bandcamp" title="Listen on Bandcamp"><svg><use href="#i-bandcamp"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="art" data-initial="S"><img alt="" loading="lazy" src="img/preach-goddamn-it.jpg"></div>
+        <div class="tt">
+          <div class="artist">Saint Christopher Webster</div>
+          <div class="title">Preach, Goddamn It <span class="yr">· 2018</span></div>
+          <button class="pv" type="button" data-src="audio/preach-goddamn-it.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">We Are Legend</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Recording / Mixing / Mastering</div>
+        <div class="links">
+          <a class="lk" href="https://open.spotify.com/album/0G6wemO5bBVh9qarvvkmJN" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/preach-goddamn-it/1370707359" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/87199569" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+
+      <article class="row">
+        <div class="art" data-initial="J"><img alt="" loading="lazy" src="img/piling-it-on.jpg"></div>
+        <div class="tt">
+          <div class="artist">Jason Alarm</div>
+          <div class="title">Piling It On <span class="yr">· 2016</span></div>
+          <button class="pv" type="button" data-src="audio/piling-it-on.m4a"><span class="pv-ico"><svg><use href="#i-play"></use></svg></span><span class="pv-name">Piling It On</span><span class="pv-bar"><i></i></span></button>
+        </div>
+        <div class="roles">Songwriting / Lead Vocals / Guitars / Recording Engineer</div>
+        <div class="links">
+
+          <a class="lk" href="https://open.spotify.com/album/4KGhGu14u04WkIWfroRo1F" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Listen on Spotify"><svg><use href="#i-spotify"></use></svg></a>
+          <a class="lk" href="https://music.apple.com/us/album/piling-it-on/1502032884" target="_blank" rel="noopener" aria-label="Listen on Apple Music" title="Listen on Apple Music"><svg><use href="#i-apple"></use></svg></a>
+          <a class="lk" href="https://tidal.com/album/133721233/u" target="_blank" rel="noopener" aria-label="Listen on Tidal" title="Listen on Tidal"><svg><use href="#i-tidal"></use></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- =================== WHAT I DO =================== -->
+<section id="process" class="section tint">
+  <div class="wrap">
+    <h2 class="sec-title">What I Do</h2>
+    <p class="sec-sub">Pre-production · Song creation · Traction</p>
+
+    <div class="process">
+      <article class="step">
+        <div class="step-in">
+          <h3>Pre-Production</h3>
+          <p>Every project starts with getting clear on your goals, scoping out what the song needs, and creating a timeline for the project so that everything runs smoothly and on-time. I can work with anyone around the world remotely, or locally here in Grand Rapids, Michigan.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="step-in">
+          <h3>Song Creation</h3>
+          <p>Next, we dive into the song creation. My unique angle is that I am a multi-instrumentalist, which means you save money by not having to hire a bunch of session musicians in addition to a producer. I can help build out your songs from start to finish — a one stop shop. Everything from production and recording to mixing and mastering. I can even do remote-controlled recording sessions using tools like Sessionwire if you have a home studio.</p>
+        </div>
+      </article>
+
+      <article class="step">
+        <div class="step-in">
+          <h3>Getting Traction</h3>
+          <p>Once your project is completed, I do my best to help guide you through the next steps. This may involve some consulting, auditing your current efforts, and even making referrals on your behalf to people in my network who specialize in music marketing, promotion, and much more.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="lanes">
+      <div>
+        <span class="lane-label">Bands</span>
+        <h3></h3>
+        <p>When a band comes in, my job isn't to play on your record — it's to capture what you already do well. Getting sounds right, keeping takes moving, calling the arrangement changes that serve the song without stepping on what makes you sound like you.</p>
+        <p>I stay out of the way where you're strong and step in where you're stuck.</p>
+        <div>
+          <span class="tag">Live tracking</span>
+          <span class="tag">Arrangement calls</span>
+          <span class="tag">Mixing</span>
+        </div>
+      </div>
+      <div>
+        <span class="lane-label">Solo Artists</span>
+        <h3></h3>
+        <p>This is where being a multi-instrumentalist saves you real money. Instead of hiring four session players plus a producer, I can track guitar, bass, keys, drums, and MIDI programming myself and build the arrangement around your vocal.</p>
+        <p>One person, one rate, first demo to final mix.</p>
+        <div>
+          <span class="tag">Guitar · Bass · Keys · Drums</span>
+          <span class="tag">Full production</span>
+          <span class="tag">Song finishing</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="#contact">Start a project</a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== WHO I WORK WITH =================== -->
+<section id="welcome" class="section">
+  <div class="wrap">
+    <h2 class="sec-title">Who I Work With</h2>
+    <p class="sec-sub"></p>
+
+    <div class="welcome-body">
+      <p>I like people who tell captivating stories and create powerful images. These people like me because I do whatever is necessary to turn their song ideas into the best record possible.</p>
+
+      <p>This can involve me playing multiple instruments, advising musical changes, writing lyrics and working on the song structure among many other things. But it always involves building a relationship with the client that encourages self confidence, open-minded creative thinking, and presence.</p>
+
+      <p>This is important to my clients because they have big ideas and emotions for their music that need to be turned into reality, and beyond being in the dark on how to do that they are also plagued by imposter syndrome and a long list of toxic outside influences.</p>
+
+      <p>My dream for my clients is for them to go out into the world and carry their songs and their records with confidence for a long time because the experience creating them was a positive one and they gained insight on what they want in life and their career as well as a bigger love for themselves as artists and human beings in the process.</p>
+
+      <p>I've worked with almost any genre of music imaginable at this point, but I especially love working with genre-blending artists and can work remotely or locally here in Grand Rapids, MI.</p>
+    </div>
+  </div>
+</section>
+
+<section id="rates" class="section tint">
+  <div class="wrap">
+    <h2 class="sec-title">Rates</h2>
+    <p class="sec-sub"></p>
+
+    <div class="rates">
+      <div>
+        <div class="price-list">
+          <div class="price">
+            <div>
+              <div class="what">Recording / Editing — hourly</div>
+              <div class="note"></div>
+            </div>
+            <div class="amt">$40<span style="font-size:.55em">/hr</span></div>
+          </div>
+          <div class="price">
+            <div>
+              <div class="what">10-hour block</div>
+              <div class="note"></div>
+            </div>
+            <div class="amt">$350</div>
+          </div>
+          <div class="price">
+            <div>
+              <div class="what">Mixing</div>
+              <div class="note"></div>
+            </div>
+            <div class="amt">from $200</div>
+          </div>
+        </div>
+        <p style="margin-top:28px;color:var(--muted);max-width:52ch">Sessions run at <strong style="font-weight:400">Cold War Studios</strong> in Grand Rapids — my room of choice. Remote mixing and session guitar happen from anywhere; you send stems, I send back a record.</p>
+        <a class="btn" href="#room">See the room</a>
+      </div>
+
+      <aside class="offer">
+        <p class="eyebrow" style="margin-bottom:0">Free · No commitment</p>
+        <h3>60-second mix preview for first time clients</h3>
+        <p></p>
+        <ol>
+          <li>You send multitracks or stems, your rough mix, and a few lines on what isn't working</li>
+          <li>I spend an hour mixing part of the song (up to 60 seconds) and record a 2-minute video walking you through what I heard, what I did, and where I'd take a full mix.</li>
+          <li>3–7 days later: mixed WAV + walkthrough video</li>
+          <li>You listen. No follow-up pressure.</li>
+        </ol>
+        <a class="btn btn--solid" href="mailto:matthew.a.waterman@gmail.com?subject=Free%2060-second%20mix%20preview&amp;body=Song%20title%3A%0AGenre%3A%0AReference%20track%3A%0AStem%20link%3A%0AWhich%2060%20seconds%3A%0AWhat's%20not%20working%3A">Claim a slot</a>
+        <p class="cap">Capped at 4 per month so they get done well.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- =================== OTHER SERVICES =================== -->
+<section id="other" class="section">
+  <div class="wrap">
+    <h2 class="sec-title">Other Services</h2>
+    <p class="sec-sub">Quoted per project</p>
+
+    <div class="svc">
+      <div>
+        <span class="num">Song Finishing</span>
+        <h3></h3>
+        <p>This is the work I love most. You've got 80% of a song sitting on a hard drive. I help you close the gap — production ideas, arrangement, that last push to done.</p>
+      </div>
+      <div>
+        <span class="num">Session Playing</span>
+        <h3></h3>
+        <p>Guitar, bass, keys, drums, and MIDI programming. Instead of booking four players, send me a rough and I'll build the parts the song is asking for — in person or remote, from anywhere.</p>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn" href="#contact">Ask about a project</a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== THE ROOM =================== -->
+<section id="room" class="room tint">
+  <div class="wrap">
+    <h2 class="sec-title">The Room</h2>
+    <p class="sec-sub">Cold War Studios · Grand Rapids</p>
+  </div>
+
+  <div class="bleed">
+    <figure class="pano">
+      <img src="img/cold-war-control-room.jpg"
+           srcset="img/cold-war-control-room-sm.jpg 1200w, img/cold-war-control-room.jpg 2400w"
+           sizes="100vw" width="2400" height="562"
+           alt="Control room at Cold War Studios — analog console, outboard racks, and monitors"
+           loading="lazy" decoding="async">
+    </figure>
+    <figure class="pano">
+      <img src="img/cold-war-live-room.jpg"
+           srcset="img/cold-war-live-room-sm.jpg 1200w, img/cold-war-live-room.jpg 2400w"
+           sizes="100vw" width="2400" height="571"
+           alt="Live room at Cold War Studios — guitars, amps, drums, and pedals"
+           loading="lazy" decoding="async">
+    </figure>
+  </div>
+
+  <div class="wrap room-foot">
+    <p style="color:var(--muted);max-width:56ch;margin:0 auto 26px">A real console, a wall of amps, and a room full of instruments you're welcome to use. Sessions run here — without the commercial-studio clock anxiety.</p>
+    <a class="btn" href="https://www.coldwarstudios.com/gear" target="_blank" rel="noopener">See the full gear list</a>
+  </div>
+</section>
+
+<section id="more" class="section">
+  <div class="wrap">
+    <h2 class="sec-title">Elsewhere</h2>
+    <p class="sec-sub">Teaching · Playing</p>
+
+    <div class="split">
+      <div>
+        <span class="kicker">Lessons</span>
+        <h3>School of Rock Grand Rapids</h3>
+        <p>I teach guitar, music, and recording at School of Rock Grand Rapids. If you want to learn to play — or learn to record your own songs — that's where to find me.</p>
+        <a class="tl" href="https://www.schoolofrock.com/locations/grandrapids" target="_blank" rel="noopener">Book lessons →</a>
+      </div>
+      <div>
+        <span class="kicker">Watch</span>
+        <h3>Jason Alarm: Reborn</h3>
+        <p>Full performance video. Songwriting, lead vocals, guitars, and engineering — this one's mine end to end.</p>
+        <a class="tl" href="https://www.youtube.com/watch?v=_OmR1q6ItmE" target="_blank" rel="noopener">Watch on YouTube →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section tint">
+  <div class="wrap center">
+    <h2 class="sec-title">Start a Project</h2>
+    <p class="sec-sub">No pressure, just a conversation</p>
+    <p class="narrow" style="color:var(--muted)">Send the song, a rough voice memo, or a half-finished idea — whatever stage you're at. I work with songwriters from first demo to final mix.</p>
+    <div class="btn-row">
+      <a class="btn btn--solid" href="mailto:matthew.a.waterman@gmail.com">Email me</a>
+      <a class="btn" href="https://www.instagram.com/sweet.waddy/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn" href="https://linktr.ee/mattwaterman" target="_blank" rel="noopener">All links</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© <span id="yr">2026</span> Matt Waterman</span>
+    <span>Recording · Mixing · Production · Grand Rapids, MI</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+  /* Style Lab — dev only. Add ?lab to the URL, then press Shift+L. */
+  if (new URLSearchParams(location.search).has('lab')) {
+    var _sl = document.createElement('script');
+    _sl.src = 'style-lab.js';
+    _sl.onload = function () { StyleLab.init({ hotkey: 'L', shift: true, enabled: true }); };
+    document.head.appendChild(_sl);
+  }
+</script>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  var portrait = document.querySelector('.portrait img');
+  if (portrait) {
+    portrait.addEventListener('error', function () {
+      portrait.closest('.portrait').style.display = 'none';
+    });
+  }
+
+  /* ---------- 30-second previews ----------
+     One player at a time. The probe only REMOVES dead buttons; we never wait
+     for a success event to reveal them, because file:// pages often fire
+     neither loadedmetadata nor error. */
+  (function () {
+    var current = null, currentBtn = null;
+
+    function setIcon(btn, name) {
+      var use = btn.querySelector('.pv-ico use');
+      if (use) use.setAttribute('href', '#i-' + name);
+    }
+
+    function stop(btn) {
+      if (!btn) return;
+      btn.classList.remove('playing');
+      setIcon(btn, 'play');
+      var bar = btn.querySelector('.pv-bar i');
+      if (bar) bar.style.width = '0';
+    }
+
+    document.querySelectorAll('.pv').forEach(function (btn) {
+      var src = btn.getAttribute('data-src');
+
+      var probe = new Audio();
+      probe.preload = 'metadata';
+      probe.addEventListener('error', function () { btn.remove(); });
+      probe.src = src;
+
+      btn.addEventListener('click', function () {
+        if (current && currentBtn === btn) {
+          if (current.paused) { current.play(); btn.classList.add('playing'); setIcon(btn, 'pause'); }
+          else { current.pause(); btn.classList.remove('playing'); setIcon(btn, 'play'); }
+          return;
+        }
+        if (current) { current.pause(); stop(currentBtn); }
+
+        current = new Audio(src);
+        currentBtn = btn;
+        btn.classList.add('playing');
+        setIcon(btn, 'pause');
+
+        current.addEventListener('timeupdate', function () {
+          var bar = btn.querySelector('.pv-bar i');
+          if (bar && current.duration) {
+            bar.style.width = (current.currentTime / current.duration * 100) + '%';
+          }
+        });
+        current.addEventListener('ended', function () { stop(btn); current = null; currentBtn = null; });
+        current.addEventListener('error', function () { stop(btn); current = null; currentBtn = null; });
+        current.play();
+      });
+    });
+  })();
+
+  document.querySelectorAll('.art img').forEach(function (img) {
+    var tile = img.parentElement;
+    function fallback() {
+      img.remove();
+      tile.textContent = tile.dataset.initial || '♪';
+    }
+    img.addEventListener('error', fallback);
+    if (img.complete && img.naturalWidth === 0) fallback();
+  });
+</script>
+
+</body>
+</html>
